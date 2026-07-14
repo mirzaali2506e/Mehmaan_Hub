@@ -50,7 +50,7 @@ const logout = () => {
             className="flex items-center gap-2 text-xl sm:text-2xl font-black tracking-tight text-neutral-900 group"
           >
             <div className="w-8 h-8 sm:w-9 sm:h-9 bg-rose-500 rounded-lg flex items-center justify-center text-white font-bold text-lg shadow-sm group-hover:bg-rose-600 transition-colors duration-200">
-              M
+              H
             </div>
             <span className="tracking-tighter">
               Mehmaan<span className="text-rose-500 font-semibold">Hub</span>
